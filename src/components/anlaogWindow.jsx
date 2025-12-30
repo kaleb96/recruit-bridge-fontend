@@ -1,6 +1,6 @@
 import { Close, Remove } from '@mui/icons-material';
 
-function AnalogWindow({ isOpen, onMinimize, onClose }) {
+function AnalogWindow({ isOpen, onMinimize, onClose, children }) {
   if (!isOpen) return null;
 
   return (
@@ -24,9 +24,7 @@ function AnalogWindow({ isOpen, onMinimize, onClose }) {
         </div>
 
         {/* 컨텐츠 영역 (Body) */}
-        <div className="flex-1 p-4 overflow-y-auto">
-          {/* 여기에 내용을 넣으세요 */}
-        </div>
+        <div className="flex-1 p-4 overflow-y-auto">{children}</div>
       </div>
     </div>
   );
